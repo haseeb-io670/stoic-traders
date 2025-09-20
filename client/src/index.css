@@ -1,0 +1,176 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-gray-dark;
+  }
+  
+  body {
+    @apply bg-secondary text-primary font-sans antialiased;
+    line-height: 1.6;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-medium text-primary;
+  }
+}
+
+@layer components {
+  /* Primary Button - Black background, white text */
+  .btn-primary {
+    @apply bg-primary text-secondary font-medium px-8 py-3 border border-primary
+    transition-all duration-300 ease-in-out
+    hover:bg-secondary hover:text-primary hover:border-primary
+    focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2
+    active:transform active:scale-95;
+  }
+  
+  /* Secondary Button - White background, black text, black border */
+  .btn-secondary {
+    @apply bg-secondary text-primary font-medium px-8 py-3 border border-primary
+    transition-all duration-300 ease-in-out
+    hover:bg-primary hover:text-secondary
+    focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2
+    active:transform active:scale-95;
+  }
+  
+  /* Ghost Button - Transparent background, black text, black border */
+  .btn-ghost {
+    @apply bg-transparent text-primary font-medium px-8 py-3 border border-primary
+    transition-all duration-300 ease-in-out
+    hover:bg-primary hover:text-secondary
+    focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2
+    active:transform active:scale-95;
+  }
+  
+  /* Text Button - No background, no border */
+  .btn-text {
+    @apply bg-transparent text-primary font-medium px-4 py-2
+    transition-all duration-300 ease-in-out
+    hover:text-gray-medium
+    focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2;
+  }
+  
+  /* Section Titles */
+  .section-title {
+    @apply text-4xl md:text-5xl font-display font-medium text-primary mb-6 leading-tight;
+  }
+
+  .section-subtitle {
+    @apply text-lg md:text-xl text-gray-medium mb-8 font-light;
+  }
+
+  /* Cards */
+  .card {
+    @apply bg-secondary border border-gray-dark p-8 
+    transition-all duration-300 ease-in-out
+    hover:shadow-lg hover:border-primary;
+  }
+  
+  .card-minimal {
+    @apply bg-secondary border border-gray-dark p-6
+    transition-all duration-300 ease-in-out
+    hover:border-primary;
+  }
+  
+  /* Input Fields */
+  .input-field {
+    @apply w-full px-4 py-3 border border-gray-dark bg-secondary text-primary
+    focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary
+    transition-all duration-300 ease-in-out;
+  }
+  
+  /* Navigation */
+  .nav-link {
+    @apply text-primary font-medium transition-all duration-300 ease-in-out
+    hover:text-gray-medium;
+  }
+  
+  .nav-link-active {
+    @apply text-primary font-medium border-b-2 border-primary;
+  }
+}
+
+:root {
+  --primary-color: #000000;      /* Pure black */
+  --secondary-color: #ffffff;    /* Pure white */
+  --gray-light: #f8f9fa;         /* Very light gray */
+  --gray-medium: #6c757d;        /* Medium gray */
+  --gray-dark: #343a40;          /* Dark gray */
+  --accent-color: #000000;       /* Black accent */
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--secondary-color);
+}
+
+.main-content {
+  padding-top: 80px; /* Height of the navbar */
+  flex: 1;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--secondary-color);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--gray-medium);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-color);
+}
+
+
+.sections {
+    padding-top: 20vh;
+}
+
+.primary-color {
+    background: var(--primary-color);
+}
+
+.text-color {
+    color: var(--text-color);
+}
+
+.secondary-color {
+    background: var(--secondary-color);
+}
+
+.border-color {
+    border-color: var(--border-color);
+}
+
+.border-color-inner {
+    border-color: var(--border-color-inner);
+}
+
+.primary-color-inner {
+    background: var(--primary-color-inner);
+}
+
+.secondary-text-color {
+    color: var(--secondary-color);
+}
+
+.text-color-inner {
+    color: var(--text-color-inner);
+}
